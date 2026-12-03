@@ -113,7 +113,7 @@ poetry add <dependency>
 
     ``` toml
     [tool.poetry.dependencies]
-    python = "^3.9"
+    python = "^3.15"
     requests = "^2.25.1"
     ```
 

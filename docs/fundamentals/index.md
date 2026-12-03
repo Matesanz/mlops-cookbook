@@ -13,9 +13,9 @@ Throughout this project, we will embrace best practices in **software developmen
 ## Project Overview
 
 
-1. [Create a virtual environment](virtual_environments.md)
-2. [Start a new project using Poetry](poetry.md)
-3. [Manage the repository using GIT](git.md)
+1. [Create a virtual environment](intro_to_virtual_environments.md)
+2. [Start a new project using Poetry](intro_to_poetry.md)
+3. [Manage the repository using GIT](intro_to_git.md)
 4. [Download dataset from Kaggle](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset/data)
 5. Docker-Compose: Create environment with MLFlow
 6. Use a sentence transformers model to transform news to vectors.

@@ -79,8 +79,8 @@ nav:
     - Tutorials:
       - tutorials/index.md
       - tutorials/basic_model_tracking.ipynb
-      # - tutorials/1-full_model_training.ipynb
-      # - tutorials/2-full_model_evaluation.ipynb
+      - tutorials/1-full_model_training.ipynb
+      - tutorials/2-full_model_evaluation.ipynb
     - Exercises:
       - exercises/index.md
       - exercises/1-intro_to_mlflow_I.ipynb

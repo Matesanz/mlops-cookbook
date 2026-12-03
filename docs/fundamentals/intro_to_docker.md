@@ -2,13 +2,13 @@
 
 Docker is a powerful platform that simplifies the process of developing, shipping, and running applications. It utilizes containerization technology to **package an application** and its dependencies **into a single, lightweight** unit known as a **container**.
 
-![docker_01](../../assets/docker/docker_01.jpg)
+![docker_01](../assets/docker/docker_01.jpg)
 
 ## What is Docker?
 
 In simple terms, Docker allows you to encapsulate your application and its dependencies into a standardized unit, ensuring that it runs consistently **across various environments**. This is achieved through the use of containers, which are isolated and portable environments that can run seamlessly on any machine supporting Docker.
 
-![docker_02](../../assets/docker/docker_02.jpg)
+![docker_02](../assets/docker/docker_02.jpg)
 
 ## Problems Docker Solves
 
@@ -20,7 +20,7 @@ One common issue in software development is the disparity between development an
 
 Docker also addresses scalability challenges. **Containers can be easily replicated and deployed across multiple machines**, providing a scalable and efficient solution. This allows your application to handle increased workloads effortlessly, making Docker an excellent choice for both small and large-scale projects.
 
-![docker_03](../../assets/docker/docker_03.jpg)
+![docker_03](../assets/docker/docker_03.jpg)
 
 ## How Docker Works
 
@@ -32,13 +32,13 @@ The Docker workflow involves three main components: Dockerfile, Image, and Conta
 
 3. **Container**: A container is an instance of a Docker image. It encapsulates the application and its dependencies, running in isolation from the host system. Containers are portable and can be easily moved between different environments.
 
-![docker_04](../../assets/docker/docker_04.jpg)
+![docker_04](../assets/docker/docker_04.jpg)
 
 ## Docker Networks and Ports
 
 Docker provides a networking capability that enables communication between containers and the outside world. Each container can be assigned its own network or share one with others, facilitating seamless interaction. Ports can be mapped between the host and containers, allowing external access to services within the containers.
 
-![docker_05](../../assets/docker/docker_05.jpg)
+![docker_05](../assets/docker/docker_05.jpg)
 
 ## Docker Commands
 
@@ -101,7 +101,7 @@ These commands and parameters provide a foundation for building and running Dock
     You can run a MLFlow server with Docker using the following command:
 
     ```bash
-    docker run --network host ghcr.io/mlflow/mlflow:v2.17.0 mlflow server
+    docker run --network host ghcr.io/mlflow/mlflow:v3.17.2 mlflow server
     ```
 
     Then go to `http://localhost:5000` to access the MLFlow server.
@@ -115,14 +115,14 @@ These commands and parameters provide a foundation for building and running Dock
     docker run \
     --net host \
     --env MLFLOW_TRACKING_URI=http://localhost:5000 \
-    ghcr.io/mlflow/mlflow:v2.17.0 \
+    ghcr.io/mlflow/mlflow:v3.17.2 \
     mlflow models serve \
     --model-uri models:/<model_name>/<model_version> \
     --port 5001 \
     --env-manager local
     ```
 
-    Then go to `http://localhost:1234` to access the MLFlow model.
+    Then go to `http://localhost:5001` to access the MLFlow model.
 
 ### `docker build` Command
 

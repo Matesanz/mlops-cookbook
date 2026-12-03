@@ -24,11 +24,11 @@ def read_root():
     touch Dockerfile
     ```
 
-2. **Define the Base Image**: Start by specifying the base image for your Dockerfile. We'll use an official Python image, specifically version 3.9-slim, to keep it lightweight. Inside the Dockerfile, add the following line:
+2. **Define the Base Image**: Start by specifying the base image for your Dockerfile. We'll use an official Python image, specifically version 3.15-slim, to keep it lightweight. Inside the Dockerfile, add the following line:
 
     ```Dockerfile
     # Use an official Python image as the base image
-    FROM python:3.9-slim
+    FROM python:3.15-slim
     ```
 
 3. **Install FastAPI and Uvicorn**: Install the necessary Python packages for your FastAPI application. In this case, we need FastAPI itself and Uvicorn, which is the ASGI server FastAPI uses. Add the following line to the Dockerfile:

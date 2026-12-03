@@ -35,10 +35,8 @@ Once you have installed MLFlow, you can launch it with the following command:
     You will see the following output:
 
     ```bash
-    [2024-02-21 23:29:52 +0100] [725738] [INFO] Starting gunicorn 21.2.0
-    [2024-02-21 23:29:52 +0100] [725738] [INFO] Listening at: http://127.0.0.1:5000 (725738)
-    [2024-02-21 23:29:52 +0100] [725738] [INFO] Using worker: sync
-    [2024-02-21 23:29:52 +0100] [725739] [INFO] Booting worker with pid: 725739
-    [2024-02-21 23:29:52 +0100] [725740] [INFO] Booting worker with pid: 725740
-    [2024-02-21 23:29:53 +0100] [725741] [INFO] Booting worker with pid: 725741
+    2026/12/03 08:48:28 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+    2026/12/03 08:48:28 INFO mlflow.store.db.utils: Updating database tables
+    2026/12/03 08:48:30 INFO:     Uvicorn running on http://127.0.0.1:5000 (Press CTRL+C to quit)
+    2026/12/03 08:48:30 INFO:     Started parent process [268]
     ```

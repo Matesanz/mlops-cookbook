@@ -8,13 +8,13 @@ An **API** is essentially a set of **rules, protocols, and tools for building so
 
 When you use an application on your smartphone or computer, that application connects to the Internet and **sends data to a server**. The server then retrieves that data, interprets it, **performs the necessary actions**, and **sends it back** to your phone or computer. The application then interprets that data and presents you with the information you wanted in a readable way. All this back-and-forth is done through APIs.
 
-![whats_an_api_01](../../assets/whats_an_api_01.jpg)
+![whats_an_api_01](../assets/whats_an_api_01.jpg)
 
 ## Parts of an API
 
 An API is not just a single element but rather a set of components that work together to enable seamless communication between different software systems. Here are the key parts of an API:
 
-![whats_an_api_02](../../assets/whats_an_api_02.jpg)
+![whats_an_api_02](../assets/whats_an_api_02.jpg)
 
 ### 1. Endpoints
 

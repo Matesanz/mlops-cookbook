@@ -10,8 +10,10 @@ Mlflow provides a [simple way to **generate an API**](https://mlflow.org/docs/la
 
 !!! note "Command to deploy a model from MLFlow"
     ```shell
-    mlflow models serve --model-uri models:/<model_name>/<model_stage>
+    mlflow models serve --model-uri models:/<model_name>@<model_alias>
     ```
+
+    You can also point to a specific version with `models:/<model_name>/<model_version>`. Model stages (`Staging`, `Production`...) are deprecated in MLflow: use [aliases](../registry/9-tag_model_ui.md) instead.
 
 !!! warning "Flask must be installed"
 
@@ -37,10 +39,10 @@ You can change the default configurations of the API by using the [following opt
 | -p, --port         | The port to listen on.                                                                                             | 5000         |
 | -h, --host         | The network address to listen on. Use 0.0.0.0 to bind to all addresses if you want to access the tracking server from other machines. | 127.0.0.1    |
 | -t, --timeout      | Timeout in seconds to serve a request.                                                                               | 60           |
-| -w, --workers      | Number of gunicorn worker processes to handle requests.                                                              | 1            |
-| --env-manager      | If specified, create an environment for MLmodel using the specified environment manager. The following values are supported: - local: use the local environment - virtualenv: use virtualenv (and pyenv for Python version management) - conda: use conda If unspecified, default to virtualenv. | virtualenv   |
+| -w, --workers      | Number of uvicorn workers to handle requests.                                                                         | 1            |
+| --env-manager      | If specified, create an environment for MLmodel using the specified environment manager. The following values are supported: - local: use the local environment - virtualenv: use venv (and pyenv for Python version management) - uv: use uv - conda: use conda If unspecified, default to virtualenv. | virtualenv   |
 | --no-conda         | If specified, use local environment.                                                                                                | -            |
-| --install-mlflow  | If specified and there is a conda or virtualenv environment to be activated, mlflow will be installed into the environment after it has been activated. The version of installed mlflow will be the same as the one used to invoke this command. | -            |
+| --install-mlflow  | If specified and there is a conda, virtualenv, or uv environment to be activated, mlflow will be installed into the environment after it has been activated. The version of installed mlflow will be the same as the one used to invoke this command. | -            |
 | --enable-mlserver | Enable serving with MLServer through the v2 inference protocol. You can use environment variables to configure MLServer. (See [here](https://mlserver.readthedocs.io/en/latest/reference/settings.html)) | -            |
 
 **Let's see some examples 😎:**
@@ -50,7 +52,7 @@ You can change the default configurations of the API by using the [following opt
     By default the **port** is set to the **5000**, we can change it to the **8888** by:
 
     ```shell
-    mlflow models serve --model-uri models:/<model_name>/<model_stage> --port 8888
+    mlflow models serve --model-uri models:/<model_name>@<model_alias> --port 8888
     ```
 
 !!! Example "Change the timeout for serving requests"
@@ -58,5 +60,5 @@ You can change the default configurations of the API by using the [following opt
     By default the **timeout** is set to **60 seconds**, we can change it to **10 seconds** by:
 
     ```shell
-    mlflow models serve --model-uri models:/<model_name>/<model_stage> --timeout 10
+    mlflow models serve --model-uri models:/<model_name>@<model_alias> --timeout 10
     ```

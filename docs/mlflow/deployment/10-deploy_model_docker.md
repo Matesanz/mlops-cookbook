@@ -10,7 +10,7 @@ Another way to deploy a model is using [**Docker**](https://www.docker.com/). Do
     docker run \
         --net host \
         --env MLFLOW_TRACKING_URI=http://localhost:5000 \
-        ghcr.io/mlflow/mlflow:v2.17.0 \
+        ghcr.io/mlflow/mlflow:v3.17.2 \
         mlflow models serve \
         --model-uri models:/<model_name>/<model_version> \
         --port 5001 \
